@@ -1,9 +1,7 @@
-Welcome to the roki-web wiki!
-
-## contents
+## :books: Contents
 
 - [Develop references](https://github.com/falgon/roki-web/wiki/Develop-references)
 
-## collaborator
+## :octocat: Collaborator
 
 - [Kiirotori Bot](https://github.com/kiirotori)
